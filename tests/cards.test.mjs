@@ -74,7 +74,7 @@ test('text is escaped for SVG', () => {
 
 test('cards show the numbers and stay balanced', () => {
   const stats = statsCard(summarize(user));
-  assert.ok(stats.includes('1 638') || stats.includes('1 638'));
+  assert.ok(stats.includes('1,638'));
   for (const svg of [stats, languagesCard(topLanguages(user))]) {
     assert.equal((svg.match(/<svg/g) ?? []).length, 1);
     assert.equal((svg.match(/<text/g) ?? []).length, (svg.match(/<\/text>/g) ?? []).length);
