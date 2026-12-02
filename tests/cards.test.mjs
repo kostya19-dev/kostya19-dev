@@ -88,7 +88,7 @@ test('render writes both cards', async () => {
     await render(user, directory);
     const stats = await readFile(join(directory, 'stats.svg'), 'utf8');
     const languages = await readFile(join(directory, 'languages.svg'), 'utf8');
-    assert.ok(stats.includes('Статистика GitHub'));
+    assert.ok(stats.includes('GitHub Stats'));
     assert.ok(languages.includes('Go 71.94%'));
   } finally {
     await rm(directory, { recursive: true, force: true });

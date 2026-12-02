@@ -106,19 +106,19 @@ ${body}
 
 export function statsCard(summary) {
   const rows = [
-    ['Вклад за год', summary.contributions],
-    ['Коммиты', summary.commits],
+    ['Contributions (last year)', summary.contributions],
+    ['Commits', summary.commits],
     ['Pull requests', summary.pullRequests],
     ['Issues', summary.issues],
-    ['Звёзды', summary.stars],
-    ['Репозитории', summary.repositories],
+    ['Stars', summary.stars],
+    ['Repositories', summary.repositories],
   ];
   const lines = rows.map(([label, value], index) => {
     const y = 68 + index * 22;
     return `  <text x="24" y="${y}" fill="${theme.text}" font-family="${theme.font}" font-size="14">${escape(label)}</text>
-  <text x="296" y="${y}" fill="${theme.value}" font-family="${theme.font}" font-size="14" font-weight="600" text-anchor="end">${escape(value.toLocaleString('ru-RU'))}</text>`;
+  <text x="296" y="${y}" fill="${theme.value}" font-family="${theme.font}" font-size="14" font-weight="600" text-anchor="end">${escape(value.toLocaleString('en-US'))}</text>`;
   });
-  return frame(320, 68 + rows.length * 22, 'Статистика GitHub', lines.join('\n'));
+  return frame(320, 68 + rows.length * 22, 'GitHub Stats', lines.join('\n'));
 }
 
 export function languagesCard(languages) {
@@ -142,7 +142,7 @@ export function languagesCard(languages) {
 ${segments.join('\n')}
   </g>
 ${legend.join('\n')}`;
-  return frame(320, 78 + rows * 22, 'Языки', body);
+  return frame(320, 78 + rows * 22, 'Most Used Languages', body);
 }
 
 export async function render(user, directory, hidden = []) {
