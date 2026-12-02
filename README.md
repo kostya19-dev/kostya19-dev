@@ -1,8 +1,6 @@
-### Konstantin Ataev
-
 <p>
-  <img src="https://raw.githubusercontent.com/kostya19-dev/kostya19-dev/output/stats.svg" alt="Статистика GitHub">
-  <img src="https://raw.githubusercontent.com/kostya19-dev/kostya19-dev/output/languages.svg" alt="Языки">
+  <img src="https://raw.githubusercontent.com/kostya19-dev/kostya19-dev/output/stats.svg" alt="Статистика GitHub" align="top">
+  <img src="https://raw.githubusercontent.com/kostya19-dev/kostya19-dev/output/languages.svg" alt="Языки" align="top">
 </p>
 
 <img src="https://streak-stats.demolab.com?user=kostya19-dev&theme=github-dark-blue&hide_border=true&locale=ru" alt="Серия дней с вкладом">
