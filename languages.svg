@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="144" viewBox="0 0 320 144" role="img">
+  <title>Most Used Languages</title>
+  <rect x="0.5" y="0.5" width="319" height="143" rx="6" fill="#0d1117" stroke="#30363d"/>
+  <text x="24" y="36" fill="#e6edf3" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif" font-size="18" font-weight="600">Most Used Languages</text>
+  <clipPath id="bar"><rect x="24" y="52" width="272" height="8" rx="4"/></clipPath>
+  <g clip-path="url(#bar)">
+    <rect x="24.00" y="52" width="105.43" height="8" fill="#00ADD8"/>
+    <rect x="129.43" y="52" width="55.50" height="8" fill="#3D6117"/>
+    <rect x="184.93" y="52" width="37.03" height="8" fill="#f34b7d"/>
+    <rect x="221.96" y="52" width="31.81" height="8" fill="#3572A5"/>
+    <rect x="253.77" y="52" width="27.27" height="8" fill="#555555"/>
+    <rect x="281.04" y="52" width="14.96" height="8" fill="#89e051"/>
+  </g>
+  <circle cx="29" cy="82" r="5" fill="#00ADD8"/>
+  <text x="40" y="86" fill="#8b949e" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif" font-size="13">Go 38.76%</text>
+  <circle cx="169" cy="82" r="5" fill="#3D6117"/>
+  <text x="180" y="86" fill="#8b949e" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif" font-size="13">TeX 20.41%</text>
+  <circle cx="29" cy="104" r="5" fill="#f34b7d"/>
+  <text x="40" y="108" fill="#8b949e" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif" font-size="13">C++ 13.61%</text>
+  <circle cx="169" cy="104" r="5" fill="#3572A5"/>
+  <text x="180" y="108" fill="#8b949e" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif" font-size="13">Python 11.70%</text>
+  <circle cx="29" cy="126" r="5" fill="#555555"/>
+  <text x="40" y="130" fill="#8b949e" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif" font-size="13">C 10.02%</text>
+  <circle cx="169" cy="126" r="5" fill="#89e051"/>
+  <text x="180" y="130" fill="#8b949e" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif" font-size="13">Shell 5.50%</text>
+</svg>
