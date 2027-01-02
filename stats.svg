@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img">
+  <title>GitHub Stats</title>
+  <rect x="0.5" y="0.5" width="319" height="199" rx="6" fill="#0d1117" stroke="#30363d"/>
+  <text x="24" y="36" fill="#e6edf3" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif" font-size="18" font-weight="600">GitHub Stats</text>
+  <text x="24" y="68" fill="#8b949e" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif" font-size="14">Contributions (last year)</text>
+  <text x="296" y="68" fill="#e6edf3" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif" font-size="14" font-weight="600" text-anchor="end">243</text>
+  <text x="24" y="90" fill="#8b949e" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif" font-size="14">Commits</text>
+  <text x="296" y="90" fill="#e6edf3" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif" font-size="14" font-weight="600" text-anchor="end">219</text>
+  <text x="24" y="112" fill="#8b949e" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif" font-size="14">Pull requests</text>
+  <text x="296" y="112" fill="#e6edf3" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif" font-size="14" font-weight="600" text-anchor="end">10</text>
+  <text x="24" y="134" fill="#8b949e" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif" font-size="14">Issues</text>
+  <text x="296" y="134" fill="#e6edf3" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif" font-size="14" font-weight="600" text-anchor="end">0</text>
+  <text x="24" y="156" fill="#8b949e" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif" font-size="14">Stars</text>
+  <text x="296" y="156" fill="#e6edf3" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif" font-size="14" font-weight="600" text-anchor="end">2</text>
+  <text x="24" y="178" fill="#8b949e" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif" font-size="14">Repositories</text>
+  <text x="296" y="178" fill="#e6edf3" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif" font-size="14" font-weight="600" text-anchor="end">14</text>
+</svg>
